@@ -39,12 +39,12 @@ jobs:
 
       - name: Commit refreshed cards
         run: |
-          if git diff --quiet -- assets; then
+          git add assets/stats.svg assets/streak.svg assets/langs.svg assets/calendar.svg
+          if git diff --cached --quiet; then
             echo "No change in stat cards."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg assets/langs.svg
           git commit -m "chore: refresh Rinnegan stat cards"
           git push
