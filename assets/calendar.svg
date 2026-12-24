@@ -377,7 +377,8 @@
   <rect x="723.6" y="159.6" width="11" height="11" rx="2.4" fill="#33224D"><title>2026-12-20: 2</title></rect>
   <rect x="737.2" y="78.0" width="11" height="11" rx="2.4" fill="#161320"><title>2026-12-21: 0</title></rect>
   <rect x="737.2" y="91.6" width="11" height="11" rx="2.4" fill="#5B3A8F"><title>2026-12-22: 33</title></rect>
-  <rect x="737.2" y="105.2" width="11" height="11" rx="2.4" fill="#33224D"><title>2026-12-23: 17</title></rect>
+  <rect x="737.2" y="105.2" width="11" height="11" rx="2.4" fill="#8B5CE0"><title>2026-12-23: 80</title></rect>
+  <rect x="737.2" y="118.8" width="11" height="11" rx="2.4" fill="#161320"><title>2026-12-24: 0</title></rect>
   <text x="57.2" y="70" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Meiryo,monospace" font-size="9.5" fill="#6E6E7E">Jan</text>
   <text x="111.6" y="70" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Meiryo,monospace" font-size="9.5" fill="#6E6E7E">Feb</text>
   <text x="166.0" y="70" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Meiryo,monospace" font-size="9.5" fill="#6E6E7E">Mar</text>
@@ -397,5 +398,5 @@
   <rect x="676.8" y="195" width="11" height="11" rx="2.4" fill="#8B5CE0"/>
   <rect x="690.4" y="195" width="11" height="11" rx="2.4" fill="#C9A6FF"/>
   <text x="708.0" y="204" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Meiryo,monospace" font-size="9.5" fill="#6E6E7E">pain</text>
-  <text x="750" y="36" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Meiryo,monospace" font-size="11.5" fill="#A8A8B8">2.1k contributions this year</text>
+  <text x="750" y="36" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',Meiryo,monospace" font-size="11.5" fill="#A8A8B8">2.2k contributions this year</text>
 </svg>
